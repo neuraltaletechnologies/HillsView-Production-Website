@@ -14,7 +14,7 @@ const services = [
     price:       'From $1,500',
     description: 'Capture your special day with stunning, timeless imagery that tells your unique love story. Comprehensive coverage from preparation through to the final dance.',
     features:    ['8+ hours of coverage', '500+ professionally edited photos', 'Online gallery & digital download', 'Print release included', 'Engagement session', 'Second photographer option'],
-    image:       'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=900&q=85&auto=format&fit=crop',
+    image:       '/Portraite/IMGL9543-optimized.jpg',
   },
   {
     label:       'Portraits',
@@ -22,7 +22,7 @@ const services = [
     price:       'From $300',
     description: 'Professional portraits for individuals, families, and corporate headshots. Compelling images that reveal personality, confidence, and authentic character.',
     features:    ['1–2 hour session', '50+ edited photos', 'Multiple outfit changes', 'Studio or location of choice', 'Professional retouching', 'Same-day preview available'],
-    image:       'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=900&q=85&auto=format&fit=crop',
+    image:       '/Portraite/PHL_1234-optimized.jpg',
   },
   {
     label:       'Film',
@@ -30,7 +30,7 @@ const services = [
     price:       'From $800',
     description: 'High-quality video production for brands, promotional campaigns, and commercial content. From concept development to final colour-graded delivery.',
     features:    ['4K video quality', 'Professional colour grading & editing', 'Multiple format delivery', 'Script & storyboard consultation', '48-hour rush delivery option', 'Drone footage available'],
-    image:       'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=900&q=85&auto=format&fit=crop',
+    image:       '/project4.jpg',
   },
   {
     label:       'Events',
@@ -38,7 +38,7 @@ const services = [
     price:       'From $600',
     description: 'Comprehensive photo and video coverage for corporate events, conferences, and special occasions. Every meaningful moment documented with precision.',
     features:    ['Full event documentation', 'Same-day highlight reel', 'Multi-photographer coverage', 'Live streaming options', 'Social-media-ready content', 'Custom branded delivery'],
-    image:       'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=900&q=85&auto=format&fit=crop',
+    image:       '/project1.jpg',
   },
 ]
 
@@ -49,8 +49,8 @@ export default function ServicesPage() {
       {/* ── Hero ── */}
       <section className="relative h-[75vh] flex items-end overflow-hidden">
         <Image
-          src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=1920&q=85&auto=format&fit=crop"
-          alt="Professional film production setup"
+          src="/project4.jpg"
+          alt=""
           fill
           className="object-cover"
           priority
@@ -89,7 +89,7 @@ export default function ServicesPage() {
               >
                 <Image
                   src={service.image}
-                  alt={service.title}
+                  alt=""
                   fill
                   className="object-cover transition-transform duration-700 group-hover:scale-105"
                   sizes="(max-width: 768px) 100vw, 50vw"
@@ -146,8 +146,8 @@ export default function ServicesPage() {
       {/* ── CTA ── */}
       <section className="relative py-44 overflow-hidden">
         <Image
-          src="https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=1920&q=85&auto=format&fit=crop"
-          alt="Cinematic event backdrop"
+          src="/project2.jpg"
+          alt=""
           fill
           className="object-cover"
         />

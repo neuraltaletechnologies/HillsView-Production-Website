@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { useRef } from 'react';
 
 const BG_IMAGE =
-  'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1920&q=85&auto=format&fit=crop';
+  '/project4.jpg';
 
 interface VideoShowcaseProps {
   title: string;
@@ -23,7 +23,7 @@ export function VideoShowcase({ title, subtitle, description }: VideoShowcasePro
       <div className="absolute inset-0">
         <Image
           src={BG_IMAGE}
-          alt="Film production behind the scenes"
+          alt=""
           fill
           className="object-cover"
         />

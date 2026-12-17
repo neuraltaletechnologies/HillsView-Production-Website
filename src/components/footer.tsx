@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Instagram, Youtube, Linkedin, Facebook, Mail, Phone, MapPin } from 'lucide-react'
+import { Instagram, Youtube, Linkedin, Facebook, Mail, MapPin } from 'lucide-react'
 
 const services = [
   'Corporate Events',
@@ -106,11 +106,12 @@ export function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start gap-3">
                 <Mail className="h-4 w-4 mt-0.5 text-amber-400/55 flex-shrink-0" />
-                <span className="text-zinc-500 text-sm font-light">info@hillsviewproduction.com</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <Phone className="h-4 w-4 mt-0.5 text-amber-400/55 flex-shrink-0" />
-                <span className="text-zinc-500 text-sm font-light">+255 123 456 789</span>
+                <a
+                  href="mailto:info@hillsviewproduction.com"
+                  className="text-zinc-500 hover:text-amber-400 transition-colors text-sm font-light break-all"
+                >
+                  info@hillsviewproduction.com
+                </a>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="h-4 w-4 mt-0.5 text-amber-400/55 flex-shrink-0" />

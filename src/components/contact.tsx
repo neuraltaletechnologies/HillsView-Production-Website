@@ -18,10 +18,6 @@ export function Contact() {
                 <p className="text-muted-foreground">hello@hillsviewproduction.com</p>
               </div>
               <div>
-                <h4 className="font-semibold">Phone</h4>
-                <p className="text-muted-foreground">+255 123 456 789</p>
-              </div>
-              <div>
                 <h4 className="font-semibold">Location</h4>
                 <p className="text-muted-foreground">Dar es Salaam, Tanzania</p>
               </div>

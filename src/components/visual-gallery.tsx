@@ -7,50 +7,50 @@ import { useRef, useState } from 'react';
 const galleryItems = [
   {
     id: '1',
-    src: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=900&q=85&auto=format&fit=crop',
-    alt: 'Wedding ceremony in golden light',
-    category: 'Weddings',
-    title: 'Love & Light',
+    src: '/Portraite/IMGL9543-optimized.jpg',
+    alt: 'Studio portrait of a woman in red',
+    category: 'Portraits',
+    title: 'Studio Portrait',
     className: 'md:col-span-2 md:row-span-2',
   },
   {
     id: '2',
-    src: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=700&q=85&auto=format&fit=crop',
-    alt: 'Portrait in golden hour light',
+    src: '/Portraite/PHL_1234-optimized.jpg',
+    alt: 'Studio portrait of a woman in yellow',
     category: 'Portraits',
-    title: 'Golden Hour',
+    title: 'Portrait in Yellow',
     className: '',
   },
   {
     id: '3',
-    src: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=700&q=85&auto=format&fit=crop',
-    alt: 'Corporate event photography',
-    category: 'Events',
-    title: 'Grand Moments',
+    src: '/project1.jpg',
+    alt: 'Laptop and phone on a white desk',
+    category: 'Commercial',
+    title: 'Workspace Still Life',
     className: '',
   },
   {
     id: '4',
-    src: 'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=700&q=85&auto=format&fit=crop',
-    alt: 'Film production setup',
+    src: '/project4.jpg',
+    alt: 'Camera, lenses and laptop on a desk',
     category: 'Film',
     title: 'Behind the Lens',
     className: '',
   },
   {
     id: '5',
-    src: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=700&q=85&auto=format&fit=crop',
-    alt: 'Camera close-up artistic',
+    src: '/project2.jpg',
+    alt: 'Laptop on a dark desk',
     category: 'Commercial',
     title: 'The Art of Vision',
     className: '',
   },
   {
     id: '6',
-    src: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&q=85&auto=format&fit=crop',
-    alt: 'Aerial landscape photography',
-    category: 'Aerial',
-    title: 'Above & Beyond',
+    src: '/hills-optimized.jpg',
+    alt: 'HillsView Productions logo',
+    category: 'Studio',
+    title: 'HillsView Productions',
     className: '',
   },
 ];
@@ -94,12 +94,9 @@ export function VisualGallery() {
 
         {/* Magazine-style grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-2 auto-rows-[280px]">
-          {galleryItems.map((item, index) => (
-            <motion.div
+          {galleryItems.map((item) => (
+            <div
               key={item.id}
-              initial={{ opacity: 0, y: 40 }}
-              animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 40 }}
-              transition={{ duration: 0.7, delay: index * 0.1 }}
               onMouseEnter={() => setHoveredId(item.id)}
               onMouseLeave={() => setHoveredId(null)}
               className={`group relative overflow-hidden cursor-pointer ${item.className}`}
@@ -149,7 +146,7 @@ export function VisualGallery() {
                   <h3 className="text-white font-semibold text-lg leading-tight">{item.title}</h3>
                 </motion.div>
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
       </div>

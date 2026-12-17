@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { useRef } from 'react';
 
 const BG_IMAGE =
-  'https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=1920&q=85&auto=format&fit=crop';
+  '/project2.jpg';
 
 export function CTASection() {
   const ref = useRef(null);
@@ -17,7 +17,7 @@ export function CTASection() {
       <div className="absolute inset-0">
         <Image
           src={BG_IMAGE}
-          alt="Cinematic event production"
+          alt=""
           fill
           className="object-cover"
         />

@@ -1,6 +1,7 @@
 import { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
+import { MasonryGallery } from '@/components/masonry-gallery'
 
 export const metadata: Metadata = {
   title: 'Portfolio - HillsView Productions',
@@ -15,7 +16,6 @@ const portfolioItems = [
     location:    'Serengeti National Park',
     year:        '2024',
     description: 'A breathtaking ceremony against Tanzania\'s most iconic landscape.',
-    image:       'https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=85&auto=format&fit=crop',
   },
   {
     id: 2,
@@ -24,7 +24,6 @@ const portfolioItems = [
     location:    'Dar es Salaam',
     year:        '2024',
     description: 'Professional headshots and team photography for a growing fintech company.',
-    image:       'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=85&auto=format&fit=crop',
   },
   {
     id: 3,
@@ -33,7 +32,6 @@ const portfolioItems = [
     location:    'Moshi',
     year:        '2024',
     description: 'Product launch video and photography for a premium Tanzanian coffee brand.',
-    image:       'https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=700&q=85&auto=format&fit=crop',
   },
   {
     id: 4,
@@ -42,7 +40,6 @@ const portfolioItems = [
     location:    'Ngorongoro',
     year:        '2024',
     description: 'Intimate portrait series celebrating Maasai culture and tradition.',
-    image:       'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=700&q=85&auto=format&fit=crop',
   },
   {
     id: 5,
@@ -51,7 +48,6 @@ const portfolioItems = [
     location:    'Zanzibar',
     year:        '2023',
     description: 'Romantic beach wedding with stunning sunset ceremonies on Zanzibar shores.',
-    image:       'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=85&auto=format&fit=crop',
   },
   {
     id: 6,
@@ -60,7 +56,6 @@ const portfolioItems = [
     location:    'Dar es Salaam',
     year:        '2024',
     description: 'Comprehensive event coverage for East Africa\'s largest tech conference.',
-    image:       'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=700&q=85&auto=format&fit=crop',
   },
 ]
 
@@ -73,8 +68,8 @@ export default function PortfolioPage() {
       {/* ── Hero ── */}
       <section className="relative h-[75vh] flex items-end overflow-hidden">
         <Image
-          src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1920&q=85&auto=format&fit=crop"
-          alt="Camera close-up artistic shot"
+          src="/project4.jpg"
+          alt=""
           fill
           className="object-cover"
           priority
@@ -121,57 +116,29 @@ export default function PortfolioPage() {
         <div className="max-w-7xl mx-auto px-6 md:px-12 lg:px-16">
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-3">
             {portfolioItems.map((item) => (
-              <div key={item.id} className="group cursor-pointer">
-                {/* Image with hover overlay */}
-                <div className="relative aspect-square overflow-hidden">
-                  <Image
-                    src={item.image}
-                    alt={item.title}
-                    fill
-                    className="object-cover transition-transform duration-700 group-hover:scale-106"
-                    sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-                  />
-                  {/* Category badge */}
-                  <div className="absolute top-4 left-4 z-10">
-                    <span className="text-white/55 text-[10px] tracking-[0.3em] uppercase font-light">
-                      {item.category}
-                    </span>
-                  </div>
-                  {/* Hover overlay */}
-                  <div className="absolute inset-0 bg-black/0 group-hover:bg-black/60 transition-colors duration-400 flex items-center justify-center">
-                    <div className="opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-center px-6">
-                      <div className="w-8 h-px bg-amber-400 mx-auto mb-3" />
-                      <p className="text-white font-semibold text-lg">{item.title}</p>
-                      <p className="text-zinc-300 text-xs tracking-wide mt-1">{item.location}</p>
-                      <span className="mt-4 inline-block px-5 py-2 border border-amber-400/60 text-amber-400 text-xs tracking-[0.2em] uppercase font-light hover:bg-amber-400 hover:text-black transition-colors">
-                        View Project
-                      </span>
-                    </div>
-                  </div>
+              <article key={item.id} className="bg-zinc-950 p-6 border border-white/5">
+                <div className="flex items-center justify-between gap-3 mb-3">
+                  <span className="text-amber-400 text-[10px] tracking-[0.25em] uppercase font-light">
+                    {item.category}
+                  </span>
+                  <span className="text-zinc-500 text-xs font-light">{item.year}</span>
                 </div>
-
-                {/* Card meta */}
-                <div className="bg-zinc-950 px-5 py-4 border-t border-white/5">
-                  <div className="flex items-center justify-between mb-1">
-                    <span className="text-amber-400 text-[10px] tracking-[0.25em] uppercase font-light">
-                      {item.category}
-                    </span>
-                    <span className="text-zinc-600 text-xs font-light">{item.year}</span>
-                  </div>
-                  <h3 className="text-white font-semibold text-base leading-tight">{item.title}</h3>
-                  <p className="text-zinc-500 text-xs font-light mt-0.5">{item.location}</p>
-                </div>
-              </div>
+                <h3 className="text-white font-semibold text-lg leading-tight">{item.title}</h3>
+                <p className="text-zinc-500 text-xs font-light mt-1">{item.location}</p>
+                <p className="text-zinc-400 text-sm font-light mt-4">{item.description}</p>
+              </article>
             ))}
           </div>
         </div>
       </section>
 
+      <MasonryGallery />
+
       {/* ── CTA ── */}
       <section className="relative py-44 overflow-hidden">
         <Image
-          src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1920&q=85&auto=format&fit=crop"
-          alt="Film production"
+          src="/project4.jpg"
+          alt=""
           fill
           className="object-cover"
         />

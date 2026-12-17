@@ -39,10 +39,10 @@ export const metadata: Metadata = {
     siteName: 'HillsView Productions',
     images: [
       {
-        url: '/og-image.jpg',
+        url: 'https://hillsviewproduction.com/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'HillsView Productions - Immersive Visual Experiences',
+        alt: 'HillsView Productions logo',
       },
     ],
     locale: 'en_US',
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'HillsView - Immersive Visual Production',
     description: 'Experience content-driven visual storytelling with immersive interactive design.',
-    images: ['/og-image.jpg'],
+    images: ['https://hillsviewproduction.com/og-image.jpg'],
     creator: '@hillsviewprod',
   },
   robots: {

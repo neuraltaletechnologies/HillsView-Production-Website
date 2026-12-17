@@ -7,43 +7,43 @@ import { useRef, useState } from 'react';
 const masonryItems = [
   {
     id: '1',
-    src: 'https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=700&q=80&auto=format&fit=crop',
-    alt: 'Wedding couple',
-    category: 'Wedding',
+    src: '/Portraite/IMGL9543-optimized.jpg',
+    alt: 'Studio portrait of a woman in red',
+    category: 'Portrait',
     span: 'large' as const,
   },
   {
     id: '2',
-    src: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80&auto=format&fit=crop',
-    alt: 'Portrait of a man',
+    src: '/Portraite/Julius-1-optimized.jpg',
+    alt: 'Studio portrait of a man in a blue jacket',
     category: 'Portrait',
     span: 'small' as const,
   },
   {
     id: '3',
-    src: 'https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=900&q=80&auto=format&fit=crop',
-    alt: 'City lights at night',
+    src: '/project2.jpg',
+    alt: 'Laptop on a dark desk',
     category: 'Commercial',
     span: 'medium' as const,
   },
   {
     id: '4',
-    src: 'https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=700&q=80&auto=format&fit=crop',
-    alt: 'Event photography',
-    category: 'Events',
+    src: '/Portraite/PHL_1234-optimized.jpg',
+    alt: 'Studio portrait of a woman in yellow',
+    category: 'Portrait',
     span: 'small' as const,
   },
   {
     id: '5',
-    src: 'https://images.unsplash.com/photo-1524117074681-31bd4de22ad3?w=700&q=80&auto=format&fit=crop',
-    alt: 'Photographer in action',
-    category: 'Behind the Scenes',
+    src: '/ntale-optimized.jpg',
+    alt: 'Studio portrait of a man in a blue shirt',
+    category: 'Portrait',
     span: 'medium' as const,
   },
   {
     id: '6',
-    src: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=900&q=80&auto=format&fit=crop',
-    alt: 'Camera equipment close-up',
+    src: '/project4.jpg',
+    alt: 'Camera and lenses on a production desk',
     category: 'Equipment',
     span: 'large' as const,
   },
@@ -85,12 +85,9 @@ export function MasonryGallery() {
 
         {/* Masonry grid */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-2 auto-rows-[260px]">
-          {masonryItems.map((item, index) => (
-            <motion.div
+          {masonryItems.map((item) => (
+            <div
               key={item.id}
-              initial={{ opacity: 0, scale: 0.96 }}
-              animate={isInView ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 0.96 }}
-              transition={{ duration: 0.7, delay: index * 0.08 }}
               onMouseEnter={() => setHoveredId(item.id)}
               onMouseLeave={() => setHoveredId(null)}
               className={`group relative overflow-hidden cursor-pointer ${spanClass(item.span)}`}
@@ -136,7 +133,7 @@ export function MasonryGallery() {
                   </span>
                 </motion.div>
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
       </div>
