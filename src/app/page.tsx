@@ -15,8 +15,8 @@ export default function Home() {
 
       <ScrollRevealSection
         title="Cinematic Excellence"
-        imageSrc="/project4.jpg"
-        imageAlt="Camera and lenses on a production desk"
+        imageSrc="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1200&q=85&auto=format&fit=crop"
+        imageAlt="Film production behind the scenes"
         layout="left"
         label="Our Vision"
         description="We craft immersive visual narratives that captivate and inspire audiences. Each frame is meticulously designed to evoke emotion and tell your unique story."
@@ -30,8 +30,8 @@ export default function Home() {
 
       <ScrollRevealSection
         title="Visual Storytelling"
-        imageSrc="/Portraite/IMGL9543-optimized.jpg"
-        imageAlt="Studio portrait of a woman in red"
+        imageSrc="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=85&auto=format&fit=crop"
+        imageAlt="Wedding photography in golden light"
         layout="right"
         label="Our Process"
         description="Our approach combines cutting-edge technology with artistic vision to create unforgettable experiences that resonate deeply with your audience."

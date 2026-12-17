@@ -4,16 +4,14 @@ import Image from 'next/image'
 
 export default function TestImages() {
   const images = [
-    { src: '/hills-optimized.jpg', alt: 'Hills Image', title: 'Hills Background (Optimized)' },
-    { src: '/ntale-optimized.jpg', alt: 'Ntale Portrait', title: 'About Image (Optimized)' },
-    { src: '/project1.jpg', alt: 'Project 1', title: 'Portfolio Project 1' },
-    { src: '/project2.jpg', alt: 'Project 2', title: 'Portfolio Project 2' },
-    { src: '/project3.jpg', alt: 'Project 3', title: 'Portfolio Project 3' },
-    { src: '/project4.jpg', alt: 'Project 4', title: 'Portfolio Project 4' },
+    { src: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=1920&q=90&auto=format&fit=crop', alt: 'Film production', title: 'Film Production Hero' },
+    { src: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=85&auto=format&fit=crop', alt: 'Portrait', title: 'Portrait Sample' },
+    { src: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=85&auto=format&fit=crop', alt: 'Project 1', title: 'Portfolio Project 1' },
+    { src: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=85&auto=format&fit=crop', alt: 'Project 2', title: 'Portfolio Project 2' },
+    { src: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=700&q=85&auto=format&fit=crop', alt: 'Project 3', title: 'Portfolio Project 3' },
+    { src: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1920&q=85&auto=format&fit=crop', alt: 'Project 4', title: 'Portfolio Project 4' },
     { src: '/logo.png', alt: 'Logo', title: 'Main Logo' },
     { src: '/LOGO Horizontal@3x.png', alt: 'Horizontal Logo', title: 'Horizontal Logo' },
-    { src: '/Portraite/Julius-1-optimized.jpg', alt: 'Julius Portrait', title: 'Julius Portrait (Optimized)' },
-    { src: '/Portraite/IMGL9543-optimized.jpg', alt: 'Portrait 2', title: 'Portrait Sample (Optimized)' },
   ]
 
   return (

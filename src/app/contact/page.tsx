@@ -53,7 +53,7 @@ export default function ContactPage() {
       {/* ── Hero ── */}
       <section className="relative h-[70vh] flex items-end overflow-hidden">
         <Image
-          src="/project4.jpg"
+          src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=1920&q=85&auto=format&fit=crop"
           alt=""
           fill
           className="object-cover"

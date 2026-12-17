@@ -1,14 +1,12 @@
 'use client'
 
 import { Star, Quote } from 'lucide-react'
-import Image from 'next/image'
 
 const testimonials = [
   {
     id: 1,
     name: "Sarah Johnson",
     title: "CEO, TechCorp Tanzania",
-    image: "/project1.jpg", // placeholder
     rating: 5,
     content: "HillsView Productions delivered exceptional quality for our corporate event. Their professionalism and attention to detail exceeded our expectations. The photos perfectly captured the essence of our brand.",
   },
@@ -16,7 +14,6 @@ const testimonials = [
     id: 2,
     name: "Michael Anderson",
     title: "Marketing Director, InnovateEast",
-    image: "/project2.jpg", // placeholder
     rating: 5,
     content: "Working with HillsView Productions was a game-changer for our marketing campaigns. Their creative vision and technical expertise resulted in stunning visuals that significantly boosted our engagement rates.",
   },
@@ -24,7 +21,6 @@ const testimonials = [
     id: 3,
     name: "Amara Mbeki",
     title: "Event Coordinator, Dar es Salaam Hotels",
-    image: "/project3.jpg", // placeholder
     rating: 5,
     content: "The wedding photography and videography services were absolutely phenomenal. Every moment was captured beautifully, and the final deliverables exceeded all our expectations.",
   },
@@ -69,14 +65,6 @@ export function Testimonials() {
 
               {/* Author */}
               <div className="flex items-center space-x-3">
-                <div className="relative h-10 w-10 rounded-full overflow-hidden bg-secondary">
-                  <Image
-                    src={testimonial.image}
-                    alt={testimonial.name}
-                    fill
-                    className="object-cover"
-                  />
-                </div>
                 <div>
                   <div className="font-semibold text-foreground">{testimonial.name}</div>
                   <div className="text-sm text-muted-foreground">{testimonial.title}</div>

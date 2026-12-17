@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { useRef } from 'react';
 
 const BG_IMAGE =
-  '/project4.jpg';
+  'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1920&q=85&auto=format&fit=crop';
 
 interface VideoShowcaseProps {
   title: string;
