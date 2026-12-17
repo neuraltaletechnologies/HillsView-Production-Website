@@ -18,7 +18,7 @@ const photoIds = new Set([
 const widths = new Set(['600', '700', '900', '1200', '1920'])
 const qualities = new Set(['80', '85', '90'])
 
-export async function onRequest({ request, params }) {
+export async function onRequest({ request, params, env }) {
   if (request.method !== 'GET' && request.method !== 'HEAD') {
     return new Response(null, { status: 405, headers: { Allow: 'GET, HEAD' } })
   }
@@ -34,32 +34,18 @@ export async function onRequest({ request, params }) {
     return new Response(null, { status: 400 })
   }
 
-  const upstream = new URL(`https://images.unsplash.com/${params.photo}`)
-  upstream.search = new URLSearchParams({ w: width, q: quality, fm: 'webp', fit: 'crop' }).toString()
-
-  let photo
-  try {
-    photo = await fetch(upstream, {
-      method: request.method,
-      redirect: 'error',
-      cf: { cacheEverything: true, cacheTtlByStatus: { '200-299': 86400, '400-599': 0 } },
-    })
-  } catch {
-    return new Response(null, { status: 502, headers: { 'Cache-Control': 'no-store' } })
+  const key = `${params.photo}/${width}-${quality}.webp`
+  const headOnly = request.method === 'HEAD'
+  const photo = headOnly ? await env.PHOTOS.head(key) : await env.PHOTOS.get(key)
+  if (!photo) {
+    return new Response(null, { status: 404, headers: { 'Cache-Control': 'no-store' } })
   }
 
-  const contentType = photo.headers.get('content-type')
-  if (!photo.ok || !contentType?.startsWith('image/')) {
-    await photo.body?.cancel()
-    return new Response(null, {
-      status: photo.status === 404 ? 404 : 502,
-      headers: { 'Cache-Control': 'no-store' },
-    })
-  }
-
-  return new Response(photo.body, {
+  return new Response(headOnly ? null : photo.body, {
     headers: {
-      'Content-Type': contentType,
+      'Content-Type': 'image/webp',
+      'Content-Length': String(photo.size),
+      ETag: photo.httpEtag,
       'Cache-Control': 'public, max-age=86400',
       'X-Content-Type-Options': 'nosniff',
     },
