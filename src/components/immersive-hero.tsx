@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { useEffect, useRef, useState } from 'react';
 
 const HERO_IMAGE =
-  'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=1920&q=90&auto=format&fit=crop';
+  '/media/photo-1492691527719-9d1e07e534b4?w=1920&q=90';
 
 export function ImmersiveHero() {
   const [mouse, setMouse] = useState({ x: 0, y: 0 });

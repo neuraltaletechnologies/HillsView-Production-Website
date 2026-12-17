@@ -15,7 +15,7 @@ export default function Home() {
 
       <ScrollRevealSection
         title="Cinematic Excellence"
-        imageSrc="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1200&q=85&auto=format&fit=crop"
+        imageSrc="/media/photo-1574717024653-61fd2cf4d44d?w=1200&q=85"
         imageAlt="Film production behind the scenes"
         layout="left"
         label="Our Vision"
@@ -30,7 +30,7 @@ export default function Home() {
 
       <ScrollRevealSection
         title="Visual Storytelling"
-        imageSrc="https://images.unsplash.com/photo-1519741497674-611481863552?w=1200&q=85&auto=format&fit=crop"
+        imageSrc="/media/photo-1519741497674-611481863552?w=1200&q=85"
         imageAlt="Wedding photography in golden light"
         layout="right"
         label="Our Process"

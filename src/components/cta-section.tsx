@@ -5,7 +5,7 @@ import Image from 'next/image';
 import { useRef } from 'react';
 
 const BG_IMAGE =
-  'https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=1920&q=85&auto=format&fit=crop';
+  '/media/photo-1519671482749-fd09be7ccebf?w=1920&q=85';
 
 export function CTASection() {
   const ref = useRef(null);

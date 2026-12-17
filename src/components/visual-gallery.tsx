@@ -7,7 +7,7 @@ import { useRef, useState } from 'react';
 const galleryItems = [
   {
     id: '1',
-    src: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=900&q=85&auto=format&fit=crop',
+    src: '/media/photo-1519741497674-611481863552?w=900&q=85',
     alt: 'Wedding ceremony in golden light',
     category: 'Weddings',
     title: 'Love & Light',
@@ -15,7 +15,7 @@ const galleryItems = [
   },
   {
     id: '2',
-    src: 'https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=700&q=85&auto=format&fit=crop',
+    src: '/media/photo-1531746020798-e6953c6e8e04?w=700&q=85',
     alt: 'Portrait in golden hour light',
     category: 'Portraits',
     title: 'Golden Hour',
@@ -23,7 +23,7 @@ const galleryItems = [
   },
   {
     id: '3',
-    src: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=700&q=85&auto=format&fit=crop',
+    src: '/media/photo-1540575467063-178a50c2df87?w=700&q=85',
     alt: 'Corporate event photography',
     category: 'Events',
     title: 'Grand Moments',
@@ -31,7 +31,7 @@ const galleryItems = [
   },
   {
     id: '4',
-    src: 'https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=700&q=85&auto=format&fit=crop',
+    src: '/media/photo-1574717024653-61fd2cf4d44d?w=700&q=85',
     alt: 'Film production setup',
     category: 'Film',
     title: 'Behind the Lens',
@@ -39,7 +39,7 @@ const galleryItems = [
   },
   {
     id: '5',
-    src: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=700&q=85&auto=format&fit=crop',
+    src: '/media/photo-1516035069371-29a1b244cc32?w=700&q=85',
     alt: 'Camera close-up artistic',
     category: 'Commercial',
     title: 'The Art of Vision',
@@ -47,7 +47,7 @@ const galleryItems = [
   },
   {
     id: '6',
-    src: 'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=900&q=85&auto=format&fit=crop',
+    src: '/media/photo-1506905925346-21bda4d32df4?w=900&q=85',
     alt: 'Aerial landscape photography',
     category: 'Aerial',
     title: 'Above & Beyond',

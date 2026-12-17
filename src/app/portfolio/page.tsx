@@ -15,7 +15,7 @@ const portfolioItems = [
     location:    'Serengeti National Park',
     year:        '2024',
     description: 'A breathtaking ceremony against Tanzania\'s most iconic landscape.',
-    image:       'https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=85&auto=format&fit=crop',
+    image:       '/media/photo-1519741497674-611481863552?w=700&q=85',
   },
   {
     id: 2,
@@ -24,7 +24,7 @@ const portfolioItems = [
     location:    'Dar es Salaam',
     year:        '2024',
     description: 'Professional headshots and team photography for a growing fintech company.',
-    image:       'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=85&auto=format&fit=crop',
+    image:       '/media/photo-1507003211169-0a1dd7228f2d?w=700&q=85',
   },
   {
     id: 3,
@@ -33,7 +33,7 @@ const portfolioItems = [
     location:    'Moshi',
     year:        '2024',
     description: 'Product launch video and photography for a premium Tanzanian coffee brand.',
-    image:       'https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=700&q=85&auto=format&fit=crop',
+    image:       '/media/photo-1449824913935-59a10b8d2000?w=700&q=85',
   },
   {
     id: 4,
@@ -42,7 +42,7 @@ const portfolioItems = [
     location:    'Ngorongoro',
     year:        '2024',
     description: 'Intimate portrait series celebrating Maasai culture and tradition.',
-    image:       'https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=700&q=85&auto=format&fit=crop',
+    image:       '/media/photo-1506905925346-21bda4d32df4?w=700&q=85',
   },
   {
     id: 5,
@@ -51,7 +51,7 @@ const portfolioItems = [
     location:    'Zanzibar',
     year:        '2023',
     description: 'Romantic beach wedding with stunning sunset ceremonies on Zanzibar shores.',
-    image:       'https://images.unsplash.com/photo-1511285560929-80b456fea0bc?w=700&q=85&auto=format&fit=crop',
+    image:       '/media/photo-1511285560929-80b456fea0bc?w=700&q=85',
   },
   {
     id: 6,
@@ -60,7 +60,7 @@ const portfolioItems = [
     location:    'Dar es Salaam',
     year:        '2024',
     description: 'Comprehensive event coverage for East Africa\'s largest tech conference.',
-    image:       'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=700&q=85&auto=format&fit=crop',
+    image:       '/media/photo-1540575467063-178a50c2df87?w=700&q=85',
   },
 ]
 
@@ -73,7 +73,7 @@ export default function PortfolioPage() {
       {/* ── Hero ── */}
       <section className="relative h-[75vh] flex items-end overflow-hidden">
         <Image
-          src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1920&q=85&auto=format&fit=crop"
+          src="/media/photo-1516035069371-29a1b244cc32?w=1920&q=85"
           alt=""
           fill
           className="object-cover"
@@ -145,7 +145,7 @@ export default function PortfolioPage() {
       {/* ── CTA ── */}
       <section className="relative py-44 overflow-hidden">
         <Image
-          src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1920&q=85&auto=format&fit=crop"
+          src="/media/photo-1574717024653-61fd2cf4d44d?w=1920&q=85"
           alt=""
           fill
           className="object-cover"

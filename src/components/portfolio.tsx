@@ -5,28 +5,28 @@ const portfolioItems = [
     id: 1,
     title: "Wedding at Kilimanjaro",
     category: "Wedding",
-    image: "https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=85&auto=format&fit=crop",
+    image: "/media/photo-1519741497674-611481863552?w=700&q=85",
     description: "A beautiful wedding ceremony with Mount Kilimanjaro as the backdrop."
   },
   {
     id: 2,
     title: "Corporate Headshots",
     category: "Portrait",
-    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=85&auto=format&fit=crop",
+    image: "/media/photo-1507003211169-0a1dd7228f2d?w=700&q=85",
     description: "Professional headshots for a tech startup team."
   },
   {
     id: 3,
     title: "Product Launch Event",
     category: "Commercial",
-    image: "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=700&q=85&auto=format&fit=crop",
+    image: "/media/photo-1540575467063-178a50c2df87?w=700&q=85",
     description: "High-energy commercial video for a product launch."
   },
   {
     id: 4,
     title: "Family Portrait Session",
     category: "Portrait",
-    image: "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1920&q=85&auto=format&fit=crop",
+    image: "/media/photo-1516035069371-29a1b244cc32?w=1920&q=85",
     description: "Candid family moments captured in natural lighting."
   }
 ]

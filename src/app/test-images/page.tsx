@@ -4,12 +4,12 @@ import Image from 'next/image'
 
 export default function TestImages() {
   const images = [
-    { src: 'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=1920&q=90&auto=format&fit=crop', alt: 'Film production', title: 'Film Production Hero' },
-    { src: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=85&auto=format&fit=crop', alt: 'Portrait', title: 'Portrait Sample' },
-    { src: 'https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=85&auto=format&fit=crop', alt: 'Project 1', title: 'Portfolio Project 1' },
-    { src: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=85&auto=format&fit=crop', alt: 'Project 2', title: 'Portfolio Project 2' },
-    { src: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=700&q=85&auto=format&fit=crop', alt: 'Project 3', title: 'Portfolio Project 3' },
-    { src: 'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1920&q=85&auto=format&fit=crop', alt: 'Project 4', title: 'Portfolio Project 4' },
+    { src: '/media/photo-1492691527719-9d1e07e534b4?w=1920&q=90', alt: 'Film production', title: 'Film Production Hero' },
+    { src: '/media/photo-1507003211169-0a1dd7228f2d?w=700&q=85', alt: 'Portrait', title: 'Portrait Sample' },
+    { src: '/media/photo-1519741497674-611481863552?w=700&q=85', alt: 'Project 1', title: 'Portfolio Project 1' },
+    { src: '/media/photo-1507003211169-0a1dd7228f2d?w=700&q=85', alt: 'Project 2', title: 'Portfolio Project 2' },
+    { src: '/media/photo-1540575467063-178a50c2df87?w=700&q=85', alt: 'Project 3', title: 'Portfolio Project 3' },
+    { src: '/media/photo-1516035069371-29a1b244cc32?w=1920&q=85', alt: 'Project 4', title: 'Portfolio Project 4' },
     { src: '/logo.png', alt: 'Logo', title: 'Main Logo' },
     { src: '/LOGO Horizontal@3x.png', alt: 'Horizontal Logo', title: 'Horizontal Logo' },
   ]

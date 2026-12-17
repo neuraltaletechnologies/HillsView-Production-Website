@@ -2,11 +2,11 @@
 
 export default function ImageDiagnostic() {
   const testUrls = [
-    'https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?w=1920&q=90&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=700&q=85&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1519741497674-611481863552?w=700&q=85&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=700&q=85&auto=format&fit=crop',
-    'https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1920&q=85&auto=format&fit=crop',
+    '/media/photo-1492691527719-9d1e07e534b4?w=1920&q=90',
+    '/media/photo-1507003211169-0a1dd7228f2d?w=700&q=85',
+    '/media/photo-1519741497674-611481863552?w=700&q=85',
+    '/media/photo-1540575467063-178a50c2df87?w=700&q=85',
+    '/media/photo-1516035069371-29a1b244cc32?w=1920&q=85',
   ]
 
   const handleImageLoad = (url: string) => {
